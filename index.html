@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <style>
+       *{
+        margin: 0px;
+        padding: 0px;
+       }
+       video{
+        position: absolute;
+        width: 100%;
+        z-index: -10;
+       }
+       .card{
+        background-color: rgba(255, 255, 255, 0.278);
+        border: 2px solod rgba(255, 255, 255, 0.222);
+        color: white;
+        padding-top: 20px;
+        display: flex;
+        
+        }
+        p{
+            margin-left: 120px;
+            margin-top: -10px;
+        }
+        h1{
+            color: white;
+            margin-left: 70px;
+            margin-top: 200px;
+            font-size: 50px;
+        }
+        img{
+            margin-left: 600px;
+        }
+        .manu{
+            background-color: orange;
+            color: black;
+            border-radius: 50%;
+            margin-left: 20px;
+            margin-top: -10px;
+        }
+        .button{
+       background-color: orange;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        width: 3%;
+        margin-top: 10px;
+        margin-left: auto;
+        border-radius: 10px;
+      }
+      .img1{
+        margin-left: -560px;
+        margin-top: -10px;
+      }
+    </style>
+</head>
+<body>
+    <video src="home-video.m4v" autoplay loop muted></video>
+    <div class="card">
+      <div class="img1">
+         <img src="data:image/png;base64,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" width="40pxpx">
+      </div>
+
+        <p>ESG &nbsp; &nbsp; &nbsp; INVESTORS &nbsp; &nbsp; CONTACT US <br>
+        RESIDENTAL &nbsp; &nbsp; COMMERCIAL & RETAIL &nbsp; &nbsp; LIFESTYLE<p>
+        <img src="https://www.sunteckindia.com/images/logo.svg" width="70px">
+    </div>
+    <H1>BUILDING BESPOKE RESIDENCES <br>
+WITH ULTIMATE DETAIL TO LUXURY</H1>
+<div class="button"><i class="fa-solid fa-phone" style="color: #ffffff;"></i></div>
+<div class="button"><i class="fa-solid fa-envelope" style="color: #ffffff;"></i></div>
+<div class="button"><i class="fa-brands fa-whatsapp" style="color: #ffffff;"></i></div>
+</body>
+</html>
